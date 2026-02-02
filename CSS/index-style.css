@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to bottom, #af8da3, #afab8d, #8d91af);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.header-container {
+  background-image: linear-gradient(to right, #d0b7b0, #9c645c, #a7b28a);
+  border-radius: 40px;
+  width: 95%;
+  height: 12vh;
+  margin: auto;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-container div {
+  width: 25%;
+  height: 90%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.img-logo {
+  height: 99%;
+  border-radius: 60px;
+  margin-left: 3%;
+}
+
+.cabecalho {
+  font-size: 11px;
+  color: #a4d0b7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 60px;
+}
+
+.cabecalho-text {
+  margin-bottom: 5px;
+  text-shadow: 3px 3px purple;
+}
+
+.menu {
+  font-size: 20px;
+  color: #a4d0b7;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.menu-opcao {
+  text-decoration: none;
+  text-shadow: 2px 2px purple;
+  padding: 3px;
+  color: #a4d0b7;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  margin: 5px;
+}
+
+.menu-opcao:hover {
+  color: purple;
+  text-shadow: 2px 2px rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.main-flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.div1-main {
+  margin: 120px 0;
+  width: 80%;
+  padding: 150px 0;
+  color: #a4d0b7;
+  background-image: linear-gradient(to right, #d0b7b0, #9c645c, #a7b28a);
+  border-radius: 60px;
+  text-shadow: 2px 2px purple;
+}
+
+.h1-main {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: purple;
+  text-shadow: 3px 3px #a4d0b7;
+}
+
+.p-main {
+  margin: 15px 0 2px 0;
+  font-size: 20px;
+}
+
+.section-flex {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  width: 90%;
+}
+
+.div-section {
+  display: flex;
+  flex-flow: column;
+  width: 27%;
+  height: 300px;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  color: #a4d0b7;
+  text-shadow: 2px 2px purple;
+  border: 5px solid purple;
+  border-radius: 60px;
+}
+
+.color-dest {
+  color: purple;
+  text-shadow: 3px 3px #a4d0b7;
+  margin-bottom: 20px;
+}
+
+.div-article {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-around;
+  margin-bottom: 400px;
+  border: 2px solid purple;
+  border-radius: 60px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.article-format {
+  width: 22%;
+  padding: 10px;
+  margin: 10px 50px;
+  color: purple;
+  text-shadow: 2px 2px #88b199;
+}
+
+.h1-setor {
+  margin: 300px 0;
+  width: 100%;
+  font-size: 50px;
+  color: purple;
+  text-shadow: 3px 3px #a4d0b7;
+}
+
+.img-article {
+  margin-top: 20px;
+  width: 50px;
+}
+.img-setor {
+  width: 150px;
+  margin: 20px;
+  border-radius: 100px;
+}
+
+.img-banner {
+  width: 90%;
+  margin: 100px 0;
+  border-radius: 50px;
+}
+
+.footer-start {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  margin: 200px 0;
+}
+
+.footer-start h2 {
+  color: purple;
+  text-shadow: 3px 3px #a4d0b7;
+  font-size: 50px;
+}
+
+.footer-start p {
+  margin-top: 30px;
+  margin-bottom: 150px;
+  color: #a4d0b7;
+  font-size: 25px;
+  text-shadow: 1px 1px purple;
+}
+
+.footer-start a {
+  text-decoration: none;
+  color: purple;
+  background-color: #a4d0b7;
+  padding: 5px;
+  border: 1px solid purple;
+  border-radius: 50px;
+}
+
+.footer-start a:hover {
+  text-decoration: none;
+  color: #a4d0b7;
+  background-color: purple;
+  padding: 5px;
+  border: 1px solid #a4d0b7;
+  border-radius: 50px;
+}
+footer {
+  height: 150px;
+  display: flex;
+  flex-flow: column;
+  line-height: 40px;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(to bottom, #444, #333, #111);
+  color: white;
+}
